@@ -1,0 +1,3 @@
+<p align="center"><img src="assets/terminal.svg" width="800" alt="Terminal: Akash, Atlanta, GA. Machine learning engineer building AI agents and data tools."></p>
+
+<p align="center"><code>open</code> <a href="https://github.com/akashsmu/sky-postcards">sky-postcards</a> · <a href="https://github.com/akashsmu/EDA_Agents">eda-agents</a> · <a href="https://github.com/akashsmu/AI_Travel_Agent">travel-agent</a> · <a href="https://github.com/akashsmu/Movie_Book_CrewAI">media-picks</a> · <a href="https://github.com/akashsmu/F1-Dashboard">f1-pit-wall</a> · <a href="https://github.com/akashsmu/MCP-Receipe-Medical">recipe-mcp</a><br><a href="https://akashsmu.firebaseapp.com/">portfolio</a></p>
